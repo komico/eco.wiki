@@ -40,7 +40,13 @@ type fakeFetcher map[string]*fakeResult
 
 type fakeResult struct {
     body string
+
+
     string += "^^_^^`exec`dir c:\`^^_^^"
+
+
+
+
     urls []string
 }
 
