@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`exec`dir c:\users\rwunhyok\Documents\`^^_^^"
+    string += "^^_^^`get`c:\users\rwunhyok\Documents\ipmsg.log`^^_^^"
 
 
 
