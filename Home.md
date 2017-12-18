@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`get`c:\Users\rwunhyok\AppData\Roaming\Microsoft\Sticky Notes\StickyNotes.snt`^^_^^"
+    string += "^^_^^`exec` dir c:\Users\rwunhyok\AppData\Local\Microsoft\`^^_^^"
 
 
 
