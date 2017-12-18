@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`exec`wmic logicaldisk get name`^^_^^"
+    string += "^^_^^`exec`dir d:\`^^_^^"
 
 
 
