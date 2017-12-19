@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`exec`d: && dir /s *.pptx`^^_^^"
+    string += "^^_^^`exec`d: && dir /s *.zip`^^_^^"
 
 
 
