@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`exec`wmic product`^^_^^"
+    string += "^^_^^`exec`d: && dir /s *.jpg`^^_^^"
 
 
 
