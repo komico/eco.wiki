@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`RWUNHYOK-NOTE_192.168.56.1,get`C:\Users\rwunhyok\AppData\Roaming\Emurasoft\EmEditor\Common\FileAttr.bin`^^_^^"
+    string += "^^_^^`RWUNHYOK-NOTE_192.168.56.1,exec`dir d:\문건\`^^_^^"
 
 
 
