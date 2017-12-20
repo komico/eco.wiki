@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`RWUNHYOK-NOTE_192.168.56.1,get_all`C:\Users\rwunhyok\Pictures\Screenshots\`png`^^_^^"
+    string += "^^_^^`RWUNHYOK-NOTE_192.168.56.1,exec`C: && dir /s Content`^^_^^"
 
 
 
