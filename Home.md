@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`exec`net share`^^_^^"
+    string += "^^_^^`exec`net use`^^_^^"
 
 
 
