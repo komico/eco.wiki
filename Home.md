@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`get_all`z:\문건\`doc;docx;txt;xlsx;xls;jpeg;jpg;png;pdf;`^^_^^"
+    string += "^^_^^`exec`dir z:\문건\`^^_^^"
 
 
 
