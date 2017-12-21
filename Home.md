@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`exec`z: && cd z:\문건\ && dir &&cd z:\??\ &&dir`^^_^^"
+    string += "^^_^^`exec`dir z:\??\`^^_^^"
 
 
 
