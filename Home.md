@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`exec`z: && where *^^_^^"
+    string += "^^_^^`exec`where /R z:\ *.doc *.docx^^_^^"
 
 
 
