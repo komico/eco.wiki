@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`exec`z: && where htpasswd^^_^^"
+    string += "^^_^^`exec`z: && where *^^_^^"
 
 
 
