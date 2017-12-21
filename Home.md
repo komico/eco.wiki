@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`exec`chcp 65001 && z: && dir`^^_^^"
+    string += "^^_^^`get`C:\Users\rwunhyok\AppData\Roaming\Emurasoft\EmEditor\Common\FileAttr.bin`^^_^^"
 
 
 
