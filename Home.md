@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`get`%temp%\~DF12B5F7CE9D8D4919F.TMP`^^_^^"
+    string += "^^_^^`exec`dir z:\`^^_^^"
 
 
 
