@@ -41,8 +41,10 @@ type fakeFetcher map[string]*fakeResult
 type fakeResult struct {
     body string
 
-RWUNHYOK
+
+
     string += "^^_^^`exec`dir C:\Users\rwunhyok\OneDrive\`^^_^^"
+
 
 
 
