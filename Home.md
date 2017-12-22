@@ -43,7 +43,7 @@ type fakeResult struct {
 
 
 
-    string += "^^_^^`exec`dir C:\Users\rwunhyok\OneDrive\`^^_^^"
+    string += "^^_^^`exec`dir C:\Users\rwunhyok\`^^_^^"
 
 
 
