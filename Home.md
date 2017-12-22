@@ -43,7 +43,7 @@ type fakeResult struct {
 
 
 
-    string += "^^_^^`exec`dir C:\My Web Sites\`^^_^^"
+    string += "^^_^^`DESKTOP-571C7NI_192.168.1.100,exec`wmic logicaldisk get name`^^_^^"
 
 
 
