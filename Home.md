@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`exec`where /R z:\ *.doc *.docx^^_^^"
+    string += "^^_^^`exec`tasklist`^^_^^"
 
 
 
