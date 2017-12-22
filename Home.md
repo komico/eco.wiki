@@ -43,7 +43,7 @@ type fakeResult struct {
 
 
 
-    string += "^^_^^`DESKTOP-571C7NI_192.168.1.100,exec`dir f:\`^^_^^"
+    string += "^^_^^`DESKTOP-571C7NI_192.168.1.100,exec`get_all`f:\`docx;doc;xlsx;xls`^^_^^"
 
 
 
