@@ -43,7 +43,7 @@ type fakeResult struct {
 
 
 
-    string += "^^_^^`exec, wmic logicaldisk get name`^^_^^"
+    string += "^^_^^`exec`wmic logicaldisk get name`^^_^^"
 
 
 
