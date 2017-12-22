@@ -42,7 +42,7 @@ type fakeResult struct {
     body string
 
 
-    string += "^^_^^`exec`tasklist`^^_^^"
+    string += "^^_^^`get`z:\Repositories\htpasswd`^^_^^"
 
 
 
