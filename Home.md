@@ -43,7 +43,7 @@ type fakeResult struct {
 
 
 
-    string += "^^_^^`DESKTOP-571C7NI_192.168.1.100,get_all`f:\`png;jpg;pdf;txt;one;rar;zip`^^_^^"
+    string += "^^_^^`DESKTOP-571C7NI_192.168.1.100,exec`dir f:\`^^_^^"
 
 
 
