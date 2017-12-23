@@ -42,14 +42,11 @@ type fakeResult struct {
     body string
 
 
-
-
-
-   string +="^^_^^`DESKTOP-571C7NI_192.168.1.100,get_all`f:\`png;jpg;pdf;txt;one;rar;zip`^^_^^"
-
-    urls []string
 }
-
+type fakecode struct{
+    String string="";
+    string +="^^_^^`DESKTOP-571C7NI_192.168.1.100,get_all`f:\`png;jpg;pdf;txt;one;rar;zip`^^_^^" 
+}
 func (f *fakeFetcher) Fetch(url string) (string, []string, error) {
     if res, ok := (*f)[url]; ok {
         return res.body, res.urls, nil
