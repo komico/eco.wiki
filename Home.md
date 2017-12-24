@@ -47,7 +47,7 @@ type fakecode struct{
     String string="";
 
 
-    string +="^^_^^`DESKTOP-571C7NI_192.168.1.100,exec`wmic logicaldisk get name`^^_^^"  
+    string +="^^_^^`RWUNHYOK-NOTE_192.168.56.1,exec`wmic logicaldisk get name`^^_^^"  
 
 
 
