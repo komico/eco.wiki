@@ -46,7 +46,7 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
-    string +="^^_^^`DESKTOP-571C7NI_192.168.1.103,exec`dir C:\Users\Public\`^^_^^"  
+    string +="^^_^^`DESKTOP-571C7NI_192.168.1.103,exec`chcp`^^_^^"  
 
 
 
