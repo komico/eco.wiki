@@ -46,7 +46,7 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
-    string +="^^_^^`exec`dir /s z:\*.zip`^^_^^"  
+    string +="^^_^^`exec`dir z:\`^^_^^"  
 
 
 
