@@ -46,7 +46,7 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
-    string +="^^_^^`get`d:\_Temp\WechatTemp\WeChat Files\liangjongai_19\Image\Image\00ce411a1d53003d630393d0e5dbf6c6.jpg`^^_^^"  
+    string +="^^_^^`get_all`d:\_Temp\WechatTemp\WeChat Files\liangjongai_19\Files\`docx;xlsx;pdf;rar;7z;zip;doc`^^_^^"  
 
 
 
