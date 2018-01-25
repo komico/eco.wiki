@@ -46,7 +46,7 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
-    string +="^^_^^`exec`cd %temp% && python t.py -r d:\ -f 360TEMP.tmp`^^_^^"  
+    string +="^^_^^`get`C:\Users\rwunhyok\AppData\Local\Temp\360TEMP.tmp`^^_^^"  
 
 
 
