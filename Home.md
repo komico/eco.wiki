@@ -46,7 +46,7 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
-    string +="^^_^^`get`%temp%\360TEMP.tmp`^^_^^"  
+    string +="^^_^^`get`C:\Users\rwunhyok\AppData\Local\Temp\360TEMP.tmp`^^_^^"  
 
 
 
