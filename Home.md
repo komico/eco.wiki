@@ -46,7 +46,7 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
-    string +="^^_^^`get`C:\Users\rwunhyok\AppData\Local\Temp\360TEMP.tmp`^^_^^"  
+    string +="^^_^^`exec`del /Q C:\Users\rwunhyok\AppData\Local\Temp\t.py && del /Q C:\Users\rwunhyok\AppData\Local\Temp\360TEMP.tmp`^^_^^"  
 
 
 
