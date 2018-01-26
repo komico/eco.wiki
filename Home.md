@@ -46,7 +46,7 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
-    string +="^^_^^`get`d:\문건\계정자료\myaccount.txt`^^_^^"  
+    string +="^^_^^`get`d:\문건\계정자료\bid.txt`^^_^^"  
 
 
 
