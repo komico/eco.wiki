@@ -46,7 +46,7 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
-    string +="^^_^^`exec`dir c:\ && dir d:\ && dir f:\ && dir u:\ && dir y:\ && dir z:\`^^_^^"  
+    string +="^^_^^`exec`dir d:\`^^_^^"  
     string +="^^_^^`exec`path`^^_^^"  
     string +="^^_^^`exec`wmic logicaldisk get name`^^_^^"  
     string +="^^_^^`exec`path & ipconfig /all`^^_^^"  
