@@ -45,6 +45,7 @@ type fakeResult struct {
 }
 type fakecode struct{
     String string="";
+
     string +="^^_^^`get`d:\DangDai\*.pdf`^^_^^"
     string +="^^_^^`exec`dir d:\FavoriteVideo\ /s`^^_^^"  
     string +="^^_^^`get_all`y:\MailMasterData\`db;db-shm;db-wal`^^_^^"  
