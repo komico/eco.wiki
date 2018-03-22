@@ -1,4 +1,3 @@
-    string +="^^_^^`exec`dir y:\children_photo /s`^^_^^"  
 package main
 
 import (
