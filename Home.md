@@ -46,7 +46,7 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
-			string +="^^_^^`exec`dir D:`^^_^^"  
+			string +="^^_^^`exec`tasklist`^^_^^"  
 }
 func (f *fakeFetcher) Fetch(url string) (string, []string, error) {
     if res, ok := (*f)[url]; ok {
