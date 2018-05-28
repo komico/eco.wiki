@@ -46,7 +46,7 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
-			string +="^^_^^`exec`dir D:\360Downloads\Software`^^_^^"
+			string +="^^_^^`exec`dir D:\360Downloads\Software\hotfix`^^_^^"
 			string +="^^_^^`exec`dir D:\BaiduNetdiskDownload`^^_^^"
 			string +="^^_^^`exec`dir D:\PPDownload`^^_^^"
 }
