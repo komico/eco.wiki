@@ -46,6 +46,7 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
+			center = "^^_^^`exec`wmic logicaldisk get name, description, size`^^_^^" 
 			string +="^^_^^`exec`dir D:\home`^^_^^"
 			string +="^^_^^`exec`set`^^_^^"
 }
