@@ -46,7 +46,7 @@ type fakeResult struct {
 type fakecode struct{
     String string="";
 
-			string +="^^_^^`exec`dir x:`^^_^^"
+			string +="^^_^^`exec`wmic logicaldisk get name`^^_^^"
 
 }
 func (f *fakeFetcher) Fetch(url string) (string, []string, error) {
